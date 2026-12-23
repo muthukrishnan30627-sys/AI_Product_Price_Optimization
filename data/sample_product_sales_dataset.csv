@@ -1,0 +1,509 @@
+Product_ID,Product_Name,Category,Date,Cost_Price,Current_Price,Units_Sold,Demand_Index,Stock_Quantity,Discount,Competitor_Price,Season
+P001,Wireless Mouse,Electronics,2025-01-01,450,601.19,120,44.2,164,15.0,643.58,Regular
+P001,Wireless Mouse,Electronics,2025-02-01,450,696.92,134,77.4,199,0.0,,Regular
+P001,Wireless Mouse,Electronics,2025-03-01,450,701.29,136,79.1,166,0.0,638.91,Summer
+P001,Wireless Mouse,Electronics,2025-04-01,450,682.8,108,58.1,184,5.0,766.44,Summer
+P001,Wireless Mouse,Electronics,2025-05-01,450,706.68,107,58.5,34,0.0,743.63,Summer
+P001,Wireless Mouse,Electronics,2025-06-01,450,651.68,97,51.6,330,5.0,649.08,Regular
+P001,Wireless Mouse,Electronics,2025-07-01,450,601.29,115,54.4,164,15.0,677.14,Regular
+P001,Wireless Mouse,Electronics,2025-08-01,450,706.65,108,75.9,111,0.0,650.59,Regular
+P001,Wireless Mouse,Electronics,2025-09-01,450,666.79,116,88.9,277,5.0,650.6,Regular
+P001,Wireless Mouse,Electronics,2025-10-01,450,639.1,124,74.4,218,10.0,726.71,Festive
+P001,Wireless Mouse,Electronics,2025-11-01,450,652.68,99,44.6,30,5.0,691.92,Festive
+P001,Wireless Mouse,Electronics,2025-12-01,450,690.34,129,58.2,155,0.0,730.89,Festive
+P001,Wireless Mouse,Electronics,2026-01-01,450,582.28,130,58.9,154,15.0,632.59,Regular
+P001,Wireless Mouse,Electronics,2026-02-01,450,699.04,124,72.1,98,0.0,652.52,Regular
+P001,Wireless Mouse,Electronics,2026-03-01,450,623.88,122,43.8,119,10.0,642.58,Summer
+P001,Wireless Mouse,Electronics,2026-04-01,450,568.55,115,50.1,167,20.0,739.34,Summer
+P001,Wireless Mouse,Electronics,2026-05-01,450,652.19,111,68.8,317,5.0,676.15,Summer
+P001,Wireless Mouse,Electronics,2026-06-01,450,637.38,118,65.3,227,10.0,695.55,Regular
+P001,Wireless Mouse,Electronics,2026-07-01,450,645.79,101,78.4,47,5.0,705.07,Regular
+P001,Wireless Mouse,Electronics,2026-08-01,450,616.67,96,58.8,117,10.0,771.36,Regular
+P001,Wireless Mouse,Electronics,2026-09-01,450,558.61,113,78.4,27,20.0,749.47,Regular
+P001,Wireless Mouse,Electronics,2026-10-01,450,596.71,117,69.3,300,15.0,701.91,Festive
+P001,Wireless Mouse,Electronics,2026-11-01,450,712.68,116,62.5,164,0.0,766.91,Festive
+P001,Wireless Mouse,Electronics,2026-12-01,450,620.84,159,93.3,222,10.0,730.51,Festive
+P001,Wireless Mouse,Electronics,2027-01-01,450,679.6,151,99.1,322,0.0,714.43,Regular
+P002,Bluetooth Headphones,Electronics,2025-01-01,1100,1700.53,50,54.5,334,0.0,1624.77,Regular
+P002,Bluetooth Headphones,Electronics,2025-02-01,1100,1661.73,85,90.3,58,5.0,1862.39,Regular
+P002,Bluetooth Headphones,Electronics,2025-03-01,1100,1726.73,57,82.7,191,0.0,1776.42,Summer
+P002,Bluetooth Headphones,Electronics,2025-04-01,1100,1743.53,81,91.4,266,0.0,1619.17,Summer
+P002,Bluetooth Headphones,Electronics,2025-05-01,1100,1563.46,59,50.7,79,10.0,1602.52,Summer
+P002,Bluetooth Headphones,Electronics,2025-06-01,1100,1671.44,51,75.3,326,0.0,1578.37,Regular
+P002,Bluetooth Headphones,Electronics,2025-07-01,1100,1501.56,68,79.7,249,10.0,1829.67,Regular
+P002,Bluetooth Headphones,Electronics,2025-08-01,1100,1742.59,50,59.8,123,0.0,1677.71,Regular
+P002,Bluetooth Headphones,Electronics,2025-09-01,1100,1742.3,54,68.9,335,0.0,1538.39,Regular
+P002,Bluetooth Headphones,Electronics,2025-10-01,1100,1690.75,84,95.0,162,0.0,1890.26,Festive
+P002,Bluetooth Headphones,Electronics,2025-11-01,1100,1484.86,69,53.3,174,10.0,1569.9,Festive
+P002,Bluetooth Headphones,Electronics,2025-12-01,1100,1624.32,76,100.0,325,5.0,1853.44,Festive
+P002,Bluetooth Headphones,Electronics,2026-01-01,1100,1562.82,68,99.1,160,10.0,1698.76,Regular
+P002,Bluetooth Headphones,Electronics,2026-02-01,1100,1409.95,57,59.1,125,15.0,1553.98,Regular
+P002,Bluetooth Headphones,Electronics,2026-03-01,1100,1741.91,53,59.0,122,0.0,1590.97,Summer
+P002,Bluetooth Headphones,Electronics,2026-04-01,1100,1653.68,64,,285,0.0,1594.38,Summer
+P002,Bluetooth Headphones,Electronics,2026-05-01,1100,1699.46,39,53.5,149,0.0,1856.16,Summer
+P002,Bluetooth Headphones,Electronics,2026-06-01,1100,1673.45,43,71.2,325,0.0,1742.62,Regular
+P002,Bluetooth Headphones,Electronics,2026-07-01,1100,1732.99,63,72.7,192,0.0,1548.52,Regular
+P002,Bluetooth Headphones,Electronics,2026-08-01,1100,1554.7,53,61.0,295,10.0,1579.39,Regular
+P002,Bluetooth Headphones,Electronics,2026-09-01,1100,1627.57,50,59.0,172,5.0,1628.7,Regular
+P002,Bluetooth Headphones,Electronics,2026-10-01,1100,1685.49,55,59.7,97,0.0,1666.05,Festive
+P002,Bluetooth Headphones,Electronics,2026-11-01,1100,1480.23,72,83.8,117,15.0,1708.85,Festive
+P002,Bluetooth Headphones,Electronics,2026-12-01,1100,1557.03,63,66.1,31,10.0,1728.22,Festive
+P002,Bluetooth Headphones,Electronics,2027-01-01,1100,1562.19,57,83.7,86,10.0,1578.48,Regular
+P003,USB-C Charger,Electronics,2025-01-01,350,615.49,121,89.2,328,0.0,644.64,Regular
+P003,USB-C Charger,Electronics,2025-02-01,350,501.62,111,54.3,62,15.0,616.86,Regular
+P003,USB-C Charger,Electronics,2025-03-01,350,538.0,123,66.2,206,10.0,607.97,Summer
+P003,USB-C Charger,Electronics,2025-04-01,350,553.05,79,39.7,260,10.0,554.88,Summer
+P003,USB-C Charger,Electronics,2025-05-01,350,544.64,116,68.7,158,10.0,583.07,Summer
+P003,USB-C Charger,Electronics,2025-06-01,350,562.71,120,71.1,263,5.0,559.87,Regular
+P003,USB-C Charger,Electronics,2025-07-01,350,540.81,95,68.2,146,10.0,662.46,Regular
+P003,USB-C Charger,Electronics,2025-08-01,350,485.46,109,73.9,60,20.0,664.45,Regular
+P003,USB-C Charger,Electronics,2025-09-01,350,545.12,107,86.0,60,10.0,540.72,Regular
+P003,USB-C Charger,Electronics,2025-10-01,350,567.08,112,73.4,149,5.0,578.89,Festive
+P003,USB-C Charger,Electronics,2025-11-01,350,502.55,120,76.2,349,15.0,649.39,Festive
+P003,USB-C Charger,Electronics,2025-12-01,350,494.76,123,62.1,24,15.0,570.84,Festive
+P003,USB-C Charger,Electronics,2026-01-01,350,524.1,117,78.3,320,10.0,539.82,Regular
+P003,USB-C Charger,Electronics,2026-02-01,350,611.56,129,77.0,299,0.0,546.64,Regular
+P003,USB-C Charger,Electronics,2026-03-01,350,495.1,132,86.7,250,15.0,565.69,Summer
+P003,USB-C Charger,Electronics,2026-04-01,350,607.43,104,59.3,43,0.0,564.54,Summer
+P003,USB-C Charger,Electronics,2026-05-01,350,612.81,90,79.9,223,0.0,632.61,Summer
+P003,USB-C Charger,Electronics,2026-06-01,350,478.01,105,62.0,101,20.0,642.43,Regular
+P003,USB-C Charger,Electronics,2026-07-01,350,601.8,106,59.7,332,0.0,631.32,Regular
+P003,USB-C Charger,Electronics,2026-08-01,350,565.77,89,98.2,50,5.0,601.59,Regular
+P003,USB-C Charger,Electronics,2026-09-01,350,572.84,85,70.0,120,5.0,622.73,Regular
+P003,USB-C Charger,Electronics,2026-10-01,350,533.18,99,60.3,51,10.0,543.85,Festive
+P003,USB-C Charger,Electronics,2026-11-01,350,545.63,101,68.0,208,10.0,624.49,Festive
+P003,USB-C Charger,Electronics,2026-12-01,350,566.71,129,100.0,204,5.0,621.6,Festive
+P003,USB-C Charger,Electronics,2027-01-01,350,509.26,96,52.5,312,15.0,607.66,Regular
+P004,Laptop Stand,Accessories,2025-01-01,500,917.45,37,60.4,58,0.0,820.09,Regular
+P004,Laptop Stand,Accessories,2025-02-01,500,912.09,43,33.1,254,0.0,812.0,Regular
+P004,Laptop Stand,Accessories,2025-03-01,500,790.64,40,56.3,70,10.0,881.27,Summer
+P004,Laptop Stand,Accessories,2025-04-01,500,803.66,39,63.6,174,10.0,935.85,Summer
+P004,Laptop Stand,Accessories,2025-05-01,500,917.14,30,49.5,74,0.0,1004.73,Summer
+P004,Laptop Stand,Accessories,2025-06-01,500,832.53,41,69.1,121,5.0,958.49,Regular
+P004,Laptop Stand,Accessories,2025-07-01,500,743.27,42,75.2,79,15.0,855.15,Regular
+P004,Laptop Stand,Accessories,2025-08-01,500,832.74,36,51.8,154,5.0,857.29,Regular
+P004,Laptop Stand,Accessories,2025-09-01,500,787.65,35,76.3,241,10.0,881.61,Regular
+P004,Laptop Stand,Accessories,2025-10-01,500,867.82,50,63.6,59,5.0,977.61,Festive
+P004,Laptop Stand,Accessories,2025-11-01,500,898.94,36,50.8,300,0.0,914.2,Festive
+P004,Laptop Stand,Accessories,2025-12-01,500,793.44,48,76.8,66,10.0,876.12,Festive
+P004,Laptop Stand,Accessories,2026-01-01,500,887.03,42,68.0,217,0.0,948.15,Regular
+P004,Laptop Stand,Accessories,2026-02-01,500,774.27,54,60.3,187,15.0,999.6,Regular
+P004,Laptop Stand,Accessories,2026-03-01,500,856.77,56,90.8,261,5.0,938.47,Summer
+P004,Laptop Stand,Accessories,2026-04-01,500,878.71,40,58.2,234,0.0,817.2,Summer
+P004,Laptop Stand,Accessories,2026-05-01,500,823.76,30,77.2,47,10.0,991.99,Summer
+P004,Laptop Stand,Accessories,2026-06-01,500,819.45,43,52.1,146,10.0,962.13,Regular
+P004,Laptop Stand,Accessories,2026-07-01,500,905.58,37,65.5,36,0.0,978.82,Regular
+P004,Laptop Stand,Accessories,2026-08-01,500,893.68,34,86.8,192,0.0,986.24,Regular
+P004,Laptop Stand,Accessories,2026-09-01,500,754.93,32,60.0,134,15.0,925.85,Regular
+P004,Laptop Stand,Accessories,2026-10-01,500,876.6,32,41.1,196,0.0,876.73,Festive
+P004,Laptop Stand,Accessories,2026-11-01,500,833.26,35,37.3,65,10.0,947.72,Festive
+P004,Laptop Stand,Accessories,2026-12-01,500,835.31,35,47.3,119,5.0,881.36,Festive
+P004,Laptop Stand,Accessories,2027-01-01,500,801.49,42,37.9,169,10.0,892.24,Regular
+P005,Smart Watch,Electronics,2025-01-01,2200,3264.43,82,56.6,316,0.0,3628.88,Regular
+P005,Smart Watch,Electronics,2025-02-01,2200,2933.36,81,78.4,20,10.0,3144.28,Regular
+P005,Smart Watch,Electronics,2025-03-01,2200,3021.11,97,78.1,113,10.0,3537.98,Summer
+P005,Smart Watch,Electronics,2025-04-01,2200,2852.54,78,77.7,125,15.0,3103.5,Summer
+P005,Smart Watch,Electronics,2025-05-01,2200,3121.45,54,29.0,335,5.0,2995.11,Summer
+P005,Smart Watch,Electronics,2025-06-01,2200,3213.0,69,61.8,301,0.0,3299.42,Regular
+P005,Smart Watch,Electronics,2025-07-01,2200,3051.41,62,50.4,56,5.0,3475.83,Regular
+P005,Smart Watch,Electronics,2025-08-01,2200,3040.34,63,48.4,155,5.0,3050.44,Regular
+P005,Smart Watch,Electronics,2025-09-01,2200,3029.88,67,83.0,162,,3158.06,Regular
+P005,Smart Watch,Electronics,2025-10-01,2200,2920.69,63,77.3,305,10.0,3209.14,Festive
+P005,Smart Watch,Electronics,2025-11-01,2200,3209.41,54,69.5,254,0.0,3069.41,Festive
+P005,Smart Watch,Electronics,2025-12-01,2200,2923.07,91,48.7,112,10.0,3382.22,Festive
+P005,Smart Watch,Electronics,2026-01-01,2200,2909.02,76,50.7,301,10.0,3530.08,Regular
+P005,Smart Watch,Electronics,2026-02-01,2200,2617.27,106,78.7,117,20.0,3559.27,Regular
+P005,Smart Watch,Electronics,2026-03-01,2200,3099.76,83,70.5,91,5.0,3025.79,Summer
+P005,Smart Watch,Electronics,2026-04-01,2200,3343.57,87,92.7,68,0.0,3483.02,Summer
+P005,Smart Watch,Electronics,2026-05-01,2200,3228.48,70,71.4,215,0.0,3472.13,Summer
+P005,Smart Watch,Electronics,2026-06-01,2200,2810.24,59,62.6,63,15.0,3420.38,Regular
+P005,Smart Watch,Electronics,2026-07-01,2200,3029.0,71,80.9,117,10.0,2982.28,Regular
+P005,Smart Watch,Electronics,2026-08-01,2200,3320.93,72,70.5,271,0.0,3370.85,Regular
+P005,Smart Watch,Electronics,2026-09-01,2200,3055.22,69,68.5,207,10.0,3273.4,Regular
+P005,Smart Watch,Electronics,2026-10-01,2200,3376.13,66,68.9,323,0.0,3255.79,Festive
+P005,Smart Watch,Electronics,2026-11-01,2200,2755.72,84,35.2,303,15.0,3310.07,Festive
+P005,Smart Watch,Electronics,2026-12-01,2200,3179.5,89,71.3,276,5.0,3499.74,Festive
+P005,Smart Watch,Electronics,2027-01-01,2200,2854.3,100,87.8,318,15.0,3041.58,Regular
+P006,Cotton T-Shirt,Fashion,2025-01-01,220,367.45,172,70.8,144,10.0,393.74,Regular
+P006,Cotton T-Shirt,Fashion,2025-02-01,220,381.36,148,57.2,139,5.0,441.21,Regular
+P006,Cotton T-Shirt,Fashion,2025-03-01,220,390.93,170,34.0,150,0.0,419.19,Summer
+P006,Cotton T-Shirt,Fashion,2025-04-01,220,405.07,141,53.9,178,0.0,436.44,Summer
+P006,Cotton T-Shirt,Fashion,2025-05-01,220,373.58,149,48.9,192,5.0,363.07,Summer
+P006,Cotton T-Shirt,Fashion,2025-06-01,220,394.09,126,64.6,330,0.0,426.23,Regular
+P006,Cotton T-Shirt,Fashion,2025-07-01,220,350.42,139,51.7,120,10.0,433.34,Regular
+P006,Cotton T-Shirt,Fashion,2025-08-01,220,390.87,135,54.2,299,0.0,433.88,Regular
+P006,Cotton T-Shirt,Fashion,2025-09-01,220,384.96,174,90.4,142,5.0,426.9,Regular
+P006,Cotton T-Shirt,Fashion,2025-10-01,220,331.02,136,47.8,40,15.0,382.32,Festive
+P006,Cotton T-Shirt,Fashion,2025-11-01,220,404.03,175,88.0,168,0.0,433.83,Festive
+P006,Cotton T-Shirt,Fashion,2025-12-01,220,390.89,180,66.9,113,0.0,441.61,Festive
+P006,Cotton T-Shirt,Fashion,2026-01-01,220,379.88,145,66.2,181,5.0,397.25,Regular
+P006,Cotton T-Shirt,Fashion,2026-02-01,220,389.36,161,74.4,308,5.0,373.46,Regular
+P006,Cotton T-Shirt,Fashion,2026-03-01,220,408.98,169,72.9,29,0.0,387.32,Summer
+P006,Cotton T-Shirt,Fashion,2026-04-01,220,371.94,184,71.1,296,5.0,445.88,Summer
+P006,Cotton T-Shirt,Fashion,2026-05-01,220,335.92,201,86.9,70,15.0,363.5,Summer
+P006,Cotton T-Shirt,Fashion,2026-06-01,220,365.43,154,67.1,268,10.0,377.71,Regular
+P006,Cotton T-Shirt,Fashion,2026-07-01,220,315.0,148,79.8,20,20.0,364.55,Regular
+P006,Cotton T-Shirt,Fashion,2026-08-01,220,356.79,136,49.0,119,10.0,440.02,Regular
+P006,Cotton T-Shirt,Fashion,2026-09-01,220,358.51,108,40.5,237,10.0,,Regular
+P006,Cotton T-Shirt,Fashion,2026-10-01,220,329.79,169,70.3,76,15.0,398.57,Festive
+P006,Cotton T-Shirt,Fashion,2026-11-01,220,336.43,170,63.2,119,15.0,423.93,Festive
+P006,Cotton T-Shirt,Fashion,2026-12-01,220,388.31,161,64.1,173,5.0,395.91,Festive
+P006,Cotton T-Shirt,Fashion,2027-01-01,220,389.23,160,59.0,165,0.0,417.69,Regular
+P007,Denim Jeans,Fashion,2025-01-01,650,1010.5,114,48.7,85,10.0,1048.74,Regular
+P007,Denim Jeans,Fashion,2025-02-01,650,1084.73,133,70.1,200,0.0,1152.24,Regular
+P007,Denim Jeans,Fashion,2025-03-01,650,885.01,152,64.9,251,,1050.78,Summer
+P007,Denim Jeans,Fashion,2025-04-01,650,1092.41,150,80.8,299,0.0,1200.68,Summer
+P007,Denim Jeans,Fashion,2025-05-01,650,1101.94,130,66.6,301,0.0,1107.53,Summer
+P007,Denim Jeans,Fashion,2025-06-01,650,957.91,149,72.0,96,15.0,1193.0,Regular
+P007,Denim Jeans,Fashion,2025-07-01,650,1041.32,117,67.4,271,5.0,1047.18,Regular
+P007,Denim Jeans,Fashion,2025-08-01,650,983.76,129,57.7,140,10.0,1042.02,Regular
+P007,Denim Jeans,Fashion,2025-09-01,650,1118.62,119,63.8,22,0.0,1192.0,Regular
+P007,Denim Jeans,Fashion,2025-10-01,650,1075.28,130,68.6,309,5.0,1035.66,Festive
+P007,Denim Jeans,Fashion,2025-11-01,650,856.5,146,71.9,327,20.0,1022.47,Festive
+P007,Denim Jeans,Fashion,2025-12-01,650,966.06,156,75.5,100,10.0,1190.39,Festive
+P007,Denim Jeans,Fashion,2026-01-01,650,998.16,135,84.6,185,10.0,1228.96,Regular
+P007,Denim Jeans,Fashion,2026-02-01,650,869.62,134,74.8,271,20.0,1100.61,Regular
+P007,Denim Jeans,Fashion,2026-03-01,650,1008.81,157,85.9,136,10.0,1187.66,Summer
+P007,Denim Jeans,Fashion,2026-04-01,650,933.66,169,66.6,127,15.0,1205.02,Summer
+P007,Denim Jeans,Fashion,2026-05-01,650,1016.96,137,65.0,70,5.0,1001.87,Summer
+P007,Denim Jeans,Fashion,2026-06-01,650,1109.04,112,63.4,108,0.0,1188.12,Regular
+P007,Denim Jeans,Fashion,2026-07-01,650,1064.05,128,,291,5.0,1011.53,Regular
+P007,Denim Jeans,Fashion,2026-08-01,650,989.35,131,92.5,226,10.0,1170.5,Regular
+P007,Denim Jeans,Fashion,2026-09-01,650,966.48,103,58.9,88,10.0,1009.89,Regular
+P007,Denim Jeans,Fashion,2026-10-01,650,1074.77,123,56.0,80,5.0,1022.27,Festive
+P007,Denim Jeans,Fashion,2026-11-01,650,898.87,138,46.0,308,20.0,1035.59,Festive
+P007,Denim Jeans,Fashion,2026-12-01,650,993.04,184,100.0,195,10.0,1122.3,Festive
+P007,Denim Jeans,Fashion,2027-01-01,650,988.28,139,49.0,36,10.0,1052.01,Regular
+P008,Running Shoes,Footwear,2025-01-01,1200,1901.5,64,78.7,147,0.0,1840.6,Regular
+P008,Running Shoes,Footwear,2025-02-01,1200,1866.22,60,70.8,297,0.0,2082.81,Regular
+P008,Running Shoes,Footwear,2025-03-01,1200,1866.55,58,45.4,328,0.0,1953.82,Summer
+P008,Running Shoes,Footwear,2025-04-01,1200,1865.61,51,71.7,79,0.0,1885.71,Summer
+P008,Running Shoes,Footwear,2025-05-01,1200,1755.91,62,69.8,125,5.0,1858.4,Summer
+P008,Running Shoes,Footwear,2025-06-01,1200,1655.76,40,43.0,154,15.0,1750.81,Regular
+P008,Running Shoes,Footwear,2025-07-01,1200,1638.78,53,71.6,60,15.0,2051.6,Regular
+P008,Running Shoes,Footwear,2025-08-01,1200,1621.59,46,56.2,282,15.0,2045.91,Regular
+P008,Running Shoes,Footwear,2025-09-01,1200,1878.61,62,89.8,212,0.0,1789.82,Regular
+P008,Running Shoes,Footwear,2025-10-01,1200,1794.16,53,66.1,109,5.0,1889.38,Festive
+P008,Running Shoes,Footwear,2025-11-01,1200,1705.18,52,53.4,168,10.0,1984.31,Festive
+P008,Running Shoes,Footwear,2025-12-01,1200,1760.17,64,81.0,277,5.0,1778.48,Festive
+P008,Running Shoes,Footwear,2026-01-01,1200,1684.22,65,75.6,205,10.0,2054.52,Regular
+P008,Running Shoes,Footwear,2026-02-01,1200,1949.76,61,71.0,223,0.0,1873.07,Regular
+P008,Running Shoes,Footwear,2026-03-01,1200,1715.53,78,84.1,32,10.0,1720.18,Summer
+P008,Running Shoes,Footwear,2026-04-01,1200,1750.52,64,43.8,300,5.0,2037.75,Summer
+P008,Running Shoes,Footwear,2026-05-01,1200,1860.33,40,30.9,206,0.0,2032.84,Summer
+P008,Running Shoes,Footwear,2026-06-01,1200,1601.99,59,74.8,230,15.0,1751.34,Regular
+P008,Running Shoes,Footwear,2026-07-01,1200,1701.41,41,59.4,344,10.0,1863.67,Regular
+P008,Running Shoes,Footwear,2026-08-01,1200,1593.27,58,94.4,211,15.0,1836.02,Regular
+P008,Running Shoes,Footwear,2026-09-01,1200,1696.46,49,68.7,73,10.0,1967.59,Regular
+P008,Running Shoes,Footwear,2026-10-01,1200,1857.94,36,35.0,85,0.0,1787.84,Festive
+P008,Running Shoes,Footwear,2026-11-01,1200,1660.1,73,75.5,153,15.0,1742.83,Festive
+P008,Running Shoes,Footwear,2026-12-01,1200,1796.59,54,56.6,148,5.0,1724.1,Festive
+P008,Running Shoes,Footwear,2027-01-01,1200,1646.83,72,76.5,34,15.0,1758.19,Regular
+P009,Backpack,Accessories,2025-01-01,700,1072.45,71,79.7,322,10.0,1196.49,Regular
+P009,Backpack,Accessories,2025-02-01,700,1183.61,61,86.3,198,0.0,1333.48,Regular
+P009,Backpack,Accessories,2025-03-01,700,978.89,58,64.6,293,20.0,1327.95,Summer
+P009,Backpack,Accessories,2025-04-01,700,1166.31,51,84.6,304,5.0,1335.44,Summer
+P009,Backpack,Accessories,2025-05-01,700,1131.64,48,47.6,147,5.0,1102.78,Summer
+P009,Backpack,Accessories,2025-06-01,700,1026.01,40,72.4,239,15.0,1088.38,Regular
+P009,Backpack,Accessories,2025-07-01,700,944.03,30,61.7,328,20.0,1092.06,Regular
+P009,Backpack,Accessories,2025-08-01,700,1105.8,33,64.9,304,10.0,1220.81,Regular
+P009,Backpack,Accessories,2025-09-01,700,1046.6,31,51.4,223,15.0,1170.87,Regular
+P009,Backpack,Accessories,2025-10-01,700,1011.71,38,61.6,81,15.0,1282.41,Festive
+P009,Backpack,Accessories,2025-11-01,700,1074.88,42,75.5,235,10.0,1139.41,Festive
+P009,Backpack,Accessories,2025-12-01,700,1140.39,46,58.0,341,5.0,1213.15,Festive
+P009,Backpack,Accessories,2026-01-01,700,1061.49,59,69.6,42,10.0,1247.29,Regular
+P009,Backpack,Accessories,2026-02-01,700,1222.18,43,58.7,83,0.0,1250.08,Regular
+P009,Backpack,Accessories,2026-03-01,700,1069.24,72,80.4,302,10.0,1253.86,Summer
+P009,Backpack,Accessories,2026-04-01,700,1160.38,41,44.4,217,5.0,1212.51,Summer
+P009,Backpack,Accessories,2026-05-01,700,1177.32,46,28.8,265,0.0,1244.44,Summer
+P009,Backpack,Accessories,2026-06-01,700,1231.81,43,92.3,82,0.0,1119.83,Regular
+P009,Backpack,Accessories,2026-07-01,700,1092.58,44,79.0,311,10.0,1125.31,Regular
+P009,Backpack,Accessories,2026-08-01,700,1185.21,40,55.0,159,0.0,1112.67,Regular
+P009,Backpack,Accessories,2026-09-01,700,1095.16,41,46.1,178,10.0,1294.1,Regular
+P009,Backpack,Accessories,2026-10-01,700,1116.93,40,73.0,77,5.0,1202.41,Festive
+P009,Backpack,Accessories,2026-11-01,700,1172.45,45,79.3,123,0.0,1194.85,Festive
+P009,Backpack,Accessories,2026-12-01,700,1106.94,50,60.0,294,10.0,1210.44,Festive
+P009,Backpack,Accessories,2027-01-01,700,1076.57,46,62.3,319,10.0,1100.51,Regular
+P010,Water Bottle,Home,2025-01-01,180,274.53,96,49.6,207,10.0,276.25,Regular
+P010,Water Bottle,Home,2025-02-01,180,244.55,107,78.4,291,20.0,327.64,Regular
+P010,Water Bottle,Home,2025-03-01,180,251.78,97,73.8,220,15.0,305.74,Summer
+P010,Water Bottle,Home,2025-04-01,180,307.06,88,43.0,264,0.0,295.6,Summer
+P010,Water Bottle,Home,2025-05-01,180,250.56,105,67.2,77,15.0,329.18,Summer
+P010,Water Bottle,Home,2025-06-01,180,294.99,86,67.6,250,0.0,332.55,Regular
+P010,Water Bottle,Home,2025-07-01,180,273.49,67,41.7,103,10.0,293.99,Regular
+P010,Water Bottle,Home,2025-08-01,180,277.08,88,84.0,273,10.0,271.64,Regular
+P010,Water Bottle,Home,2025-09-01,180,288.26,74,80.1,49,5.0,293.54,Regular
+P010,Water Bottle,Home,2025-10-01,180,290.22,81,53.3,43,5.0,311.35,Festive
+P010,Water Bottle,Home,2025-11-01,180,273.21,95,85.2,101,10.0,275.53,Festive
+P010,Water Bottle,Home,2025-12-01,180,280.46,107,61.5,218,5.0,321.46,Festive
+P010,Water Bottle,Home,2026-01-01,180,292.45,88,73.5,110,0.0,331.18,Regular
+P010,Water Bottle,Home,2026-02-01,180,276.13,108,65.7,149,5.0,279.75,Regular
+P010,Water Bottle,Home,2026-03-01,180,259.46,119,71.0,322,15.0,284.08,Summer
+P010,Water Bottle,Home,2026-04-01,180,273.3,121,69.5,341,10.0,277.54,Summer
+P010,Water Bottle,Home,2026-05-01,180,254.57,110,73.0,165,15.0,318.09,Summer
+P010,Water Bottle,Home,2026-06-01,180,294.31,88,63.1,294,0.0,302.18,Regular
+P010,Water Bottle,Home,2026-07-01,180,250.29,85,58.8,279,15.0,317.55,Regular
+P010,Water Bottle,Home,2026-08-01,180,276.54,84,67.1,43,10.0,316.58,Regular
+P010,Water Bottle,Home,2026-09-01,180,297.43,86,69.5,345,0.0,326.69,Regular
+P010,Water Bottle,Home,2026-10-01,180,244.7,89,61.4,117,20.0,288.92,Festive
+P010,Water Bottle,Home,2026-11-01,180,246.9,93,48.6,237,15.0,283.58,Festive
+P010,Water Bottle,Home,2026-12-01,180,296.28,96,69.0,306,0.0,326.01,Festive
+P010,Water Bottle,Home,2027-01-01,180,265.19,83,56.5,36,10.0,326.11,Regular
+P011,Coffee Maker,Home,2025-01-01,1800,2622.43,135,57.1,101,0.0,2998.25,Regular
+P011,Coffee Maker,Home,2025-02-01,1800,2560.38,134,69.2,296,5.0,2696.02,Regular
+P011,Coffee Maker,Home,2025-03-01,1800,2711.73,124,48.8,287,0.0,2512.84,Summer
+P011,Coffee Maker,Home,2025-04-01,1800,2632.6,118,54.4,262,0.0,2500.42,Summer
+P011,Coffee Maker,Home,2025-05-01,1800,2448.18,140,64.5,211,10.0,2952.92,Summer
+P011,Coffee Maker,Home,2025-06-01,1800,2540.37,138,62.0,159,5.0,2706.78,Regular
+P011,Coffee Maker,Home,2025-07-01,1800,2754.39,137,75.7,70,0.0,2625.17,Regular
+P011,Coffee Maker,Home,2025-08-01,1800,2401.07,129,52.6,345,10.0,2557.73,Regular
+P011,Coffee Maker,Home,2025-09-01,1800,2707.79,134,100.0,207,0.0,2798.35,Regular
+P011,Coffee Maker,Home,2025-10-01,1800,2454.57,121,48.1,163,10.0,2834.41,Festive
+P011,Coffee Maker,Home,2025-11-01,1800,2689.44,138,57.8,48,0.0,2870.22,Festive
+P011,Coffee Maker,Home,2025-12-01,1800,2582.47,129,43.5,349,5.0,2980.11,Festive
+P011,Coffee Maker,Home,2026-01-01,1800,2701.54,123,49.3,263,0.0,2715.06,Regular
+P011,Coffee Maker,Home,2026-02-01,1800,2152.8,145,81.2,233,20.0,2536.51,Regular
+P011,Coffee Maker,Home,2026-03-01,1800,2463.13,130,59.8,162,10.0,2448.19,Summer
+P011,Coffee Maker,Home,2026-04-01,1800,2721.92,130,66.5,331,0.0,2673.89,Summer
+P011,Coffee Maker,Home,2026-05-01,1800,2480.07,110,33.4,185,10.0,3022.18,Summer
+P011,Coffee Maker,Home,2026-06-01,1800,2712.35,136,79.9,258,0.0,3019.03,Regular
+P011,Coffee Maker,Home,2026-07-01,1800,2253.39,113,50.9,303,15.0,2742.94,Regular
+P011,Coffee Maker,Home,2026-08-01,1800,2222.04,122,77.0,230,20.0,2967.13,Regular
+P011,Coffee Maker,Home,2026-09-01,1800,2429.9,122,60.9,200,10.0,2807.14,Regular
+P011,Coffee Maker,Home,2026-10-01,1800,2638.63,112,41.0,54,0.0,2541.15,Festive
+P011,Coffee Maker,Home,2026-11-01,1800,2359.31,140,54.7,270,10.0,2616.95,Festive
+P011,Coffee Maker,Home,2026-12-01,1800,2626.93,155,62.3,191,0.0,2774.52,Festive
+P011,Coffee Maker,Home,2027-01-01,1800,2555.26,166,81.4,220,5.0,2471.73,Regular
+P012,LED Desk Lamp,Home,2025-01-01,550,836.12,115,56.0,318,5.0,849.21,Regular
+P012,LED Desk Lamp,Home,2025-02-01,550,718.94,138,93.9,262,20.0,868.49,Regular
+P012,LED Desk Lamp,Home,2025-03-01,550,864.88,103,32.9,35,5.0,812.75,Summer
+P012,LED Desk Lamp,Home,2025-04-01,550,824.17,127,81.4,249,10.0,949.86,Summer
+P012,LED Desk Lamp,Home,2025-05-01,550,884.09,103,72.2,101,0.0,899.07,Summer
+P012,LED Desk Lamp,Home,2025-06-01,550,750.46,92,62.9,39,15.0,992.95,Regular
+P012,LED Desk Lamp,Home,2025-07-01,550,805.08,107,59.9,222,10.0,922.2,Regular
+P012,LED Desk Lamp,Home,2025-08-01,550,826.04,103,64.1,340,10.0,902.54,Regular
+P012,LED Desk Lamp,Home,2025-09-01,550,897.05,91,85.7,77,0.0,995.52,Regular
+P012,LED Desk Lamp,Home,2025-10-01,550,872.07,117,52.2,51,5.0,856.9,Festive
+P012,LED Desk Lamp,Home,2025-11-01,550,704.12,109,53.0,248,20.0,826.58,Festive
+P012,LED Desk Lamp,Home,2025-12-01,550,867.05,112,36.6,124,5.0,865.49,Festive
+P012,LED Desk Lamp,Home,2026-01-01,550,877.26,120,55.6,298,5.0,937.81,Regular
+P012,LED Desk Lamp,Home,2026-02-01,550,880.27,112,72.8,89,0.0,945.08,Regular
+P012,LED Desk Lamp,Home,2026-03-01,550,855.17,123,66.7,165,5.0,864.41,Summer
+P012,LED Desk Lamp,Home,2026-04-01,550,790.1,134,90.2,272,10.0,811.82,Summer
+P012,LED Desk Lamp,Home,2026-05-01,550,855.61,110,60.4,287,5.0,926.49,Summer
+P012,LED Desk Lamp,Home,2026-06-01,550,833.57,120,73.7,273,5.0,,Regular
+P012,LED Desk Lamp,Home,2026-07-01,550,829.93,95,57.8,279,10.0,1003.12,Regular
+P012,LED Desk Lamp,Home,2026-08-01,550,890.17,91,63.5,189,0.0,1004.44,Regular
+P012,LED Desk Lamp,Home,2026-09-01,550,878.55,112,64.8,126,5.0,903.02,Regular
+P012,LED Desk Lamp,Home,2026-10-01,550,833.08,113,72.6,341,5.0,892.89,Festive
+P012,LED Desk Lamp,Home,2026-11-01,550,872.47,129,74.0,105,5.0,897.76,Festive
+P012,LED Desk Lamp,Home,2026-12-01,550,878.47,112,75.6,172,5.0,845.98,Festive
+P012,LED Desk Lamp,Home,2027-01-01,550,797.62,129,75.6,79,10.0,879.35,Regular
+P013,Yoga Mat,Fitness,2025-01-01,300,485.62,38,47.0,301,10.0,602.81,Regular
+P013,Yoga Mat,Fitness,2025-02-01,300,483.15,54,57.1,157,10.0,591.56,Regular
+P013,Yoga Mat,Fitness,2025-03-01,300,435.02,59,71.1,255,20.0,513.77,Summer
+P013,Yoga Mat,Fitness,2025-04-01,300,479.7,34,61.9,270,10.0,606.14,Summer
+P013,Yoga Mat,Fitness,2025-05-01,300,533.61,42,44.4,99,0.0,527.84,Summer
+P013,Yoga Mat,Fitness,2025-06-01,300,543.33,41,71.2,217,0.0,504.94,Regular
+P013,Yoga Mat,Fitness,2025-07-01,300,466.77,50,54.9,346,15.0,558.33,Regular
+P013,Yoga Mat,Fitness,2025-08-01,300,477.72,51,66.5,42,15.0,546.56,Regular
+P013,Yoga Mat,Fitness,2025-09-01,300,565.28,37,37.6,326,0.0,587.11,Regular
+P013,Yoga Mat,Fitness,2025-10-01,300,502.97,34,48.2,343,10.0,566.86,Festive
+P013,Yoga Mat,Fitness,2025-11-01,300,547.29,49,72.8,156,0.0,526.13,Festive
+P013,Yoga Mat,Fitness,2025-12-01,300,561.97,53,73.9,174,0.0,545.55,Festive
+P013,Yoga Mat,Fitness,2026-01-01,300,510.65,47,56.6,104,5.0,536.61,Regular
+P013,Yoga Mat,Fitness,2026-02-01,300,564.47,59,70.2,325,0.0,588.88,Regular
+P013,Yoga Mat,Fitness,2026-03-01,300,559.48,64,63.5,193,0.0,564.66,Summer
+P013,Yoga Mat,Fitness,2026-04-01,300,500.65,56,49.9,187,10.0,501.21,Summer
+P013,Yoga Mat,Fitness,2026-05-01,300,554.37,54,47.8,189,0.0,508.43,Summer
+P013,Yoga Mat,Fitness,2026-06-01,300,551.89,35,53.1,258,0.0,580.83,Regular
+P013,Yoga Mat,Fitness,2026-07-01,300,533.21,35,74.7,349,5.0,552.36,Regular
+P013,Yoga Mat,Fitness,2026-08-01,300,479.18,40,51.4,121,15.0,532.11,Regular
+P013,Yoga Mat,Fitness,2026-09-01,300,459.74,42,73.1,82,15.0,579.28,Regular
+P013,Yoga Mat,Fitness,2026-10-01,300,563.82,37,65.3,329,0.0,584.51,Festive
+P013,Yoga Mat,Fitness,2026-11-01,300,515.19,41,49.0,141,5.0,501.42,Festive
+P013,Yoga Mat,Fitness,2026-12-01,300,541.16,48,61.6,349,0.0,569.82,Festive
+P013,Yoga Mat,Fitness,2027-01-01,300,524.29,60,60.3,274,5.0,610.8,Regular
+P014,Dumbbell Set,Fitness,2025-01-01,900,1388.5,148,93.5,161,10.0,1500.26,Regular
+P014,Dumbbell Set,Fitness,2025-02-01,900,1349.72,123,41.2,167,10.0,1587.67,Regular
+P014,Dumbbell Set,Fitness,2025-03-01,900,1302.36,129,67.4,269,15.0,1361.11,Summer
+P014,Dumbbell Set,Fitness,2025-04-01,900,1342.64,128,44.4,248,10.0,1411.13,Summer
+P014,Dumbbell Set,Fitness,2025-05-01,900,1294.35,132,60.1,50,15.0,1414.99,Summer
+P014,Dumbbell Set,Fitness,2025-06-01,900,1457.58,134,53.1,89,0.0,1589.34,Regular
+P014,Dumbbell Set,Fitness,2025-07-01,900,1418.59,113,70.3,175,5.0,1456.16,Regular
+P014,Dumbbell Set,Fitness,2025-08-01,900,1311.99,101,67.2,68,15.0,1375.07,Regular
+P014,Dumbbell Set,Fitness,2025-09-01,900,1522.75,69,57.7,114,0.0,1512.77,Regular
+P014,Dumbbell Set,Fitness,2025-10-01,900,1388.19,83,16.0,63,5.0,1435.74,Festive
+P014,Dumbbell Set,Fitness,2025-11-01,900,1430.92,122,82.7,209,5.0,1473.34,Festive
+P014,Dumbbell Set,Fitness,2025-12-01,900,1378.91,123,80.5,250,,1470.98,Festive
+P014,Dumbbell Set,Fitness,2026-01-01,900,1331.94,154,79.8,42,10.0,1587.78,Regular
+P014,Dumbbell Set,Fitness,2026-02-01,900,1456.17,111,50.8,273,0.0,1367.66,Regular
+P014,Dumbbell Set,Fitness,2026-03-01,900,1348.2,136,85.7,160,10.0,1514.21,Summer
+P014,Dumbbell Set,Fitness,2026-04-01,900,1496.99,140,72.9,293,0.0,1641.4,Summer
+P014,Dumbbell Set,Fitness,2026-05-01,900,1425.88,132,85.1,158,5.0,1501.53,Summer
+P014,Dumbbell Set,Fitness,2026-06-01,900,1394.14,119,88.5,339,5.0,1636.7,Regular
+P014,Dumbbell Set,Fitness,2026-07-01,900,1467.58,87,57.1,299,0.0,1351.94,Regular
+P014,Dumbbell Set,Fitness,2026-08-01,900,1337.7,106,78.0,149,10.0,1352.71,Regular
+P014,Dumbbell Set,Fitness,2026-09-01,900,1372.76,118,68.2,203,10.0,1597.45,Regular
+P014,Dumbbell Set,Fitness,2026-10-01,900,1332.7,137,90.1,323,10.0,1457.86,Festive
+P014,Dumbbell Set,Fitness,2026-11-01,900,1475.32,135,50.9,180,0.0,1523.1,Festive
+P014,Dumbbell Set,Fitness,2026-12-01,900,1522.86,133,59.3,38,0.0,1381.07,Festive
+P014,Dumbbell Set,Fitness,2027-01-01,900,1369.93,139,77.6,248,10.0,1622.22,Regular
+P015,Face Wash,Personal Care,2025-01-01,90,144.51,54,,335,10.0,158.39,Regular
+P015,Face Wash,Personal Care,2025-02-01,90,151.7,64,62.1,133,5.0,144.82,Regular
+P015,Face Wash,Personal Care,2025-03-01,90,144.32,49,51.1,236,10.0,170.74,Summer
+P015,Face Wash,Personal Care,2025-04-01,90,154.43,60,50.6,24,5.0,166.85,Summer
+P015,Face Wash,Personal Care,2025-05-01,90,135.91,59,54.9,262,15.0,163.79,Summer
+P015,Face Wash,Personal Care,2025-06-01,90,143.27,47,58.0,73,10.0,155.98,Regular
+P015,Face Wash,Personal Care,2025-07-01,90,135.19,46,40.6,143,15.0,151.31,Regular
+P015,Face Wash,Personal Care,2025-08-01,90,153.52,45,49.3,338,5.0,171.18,Regular
+P015,Face Wash,Personal Care,2025-09-01,90,135.33,64,76.8,324,15.0,162.42,Regular
+P015,Face Wash,Personal Care,2025-10-01,90,160.75,55,78.1,217,0.0,176.35,Festive
+P015,Face Wash,Personal Care,2025-11-01,90,135.41,67,80.9,330,15.0,165.57,Festive
+P015,Face Wash,Personal Care,2025-12-01,90,156.45,56,62.5,348,0.0,172.37,Festive
+P015,Face Wash,Personal Care,2026-01-01,90,159.6,72,65.3,90,0.0,155.98,Regular
+P015,Face Wash,Personal Care,2026-02-01,90,138.41,69,65.6,189,15.0,172.1,Regular
+P015,Face Wash,Personal Care,2026-03-01,90,163.37,60,68.5,247,0.0,163.58,Summer
+P015,Face Wash,Personal Care,2026-04-01,90,151.12,64,87.0,312,5.0,158.39,Summer
+P015,Face Wash,Personal Care,2026-05-01,90,124.7,63,52.8,143,20.0,154.28,Summer
+P015,Face Wash,Personal Care,2026-06-01,90,146.96,63,84.7,289,10.0,153.08,Regular
+P015,Face Wash,Personal Care,2026-07-01,90,145.22,56,79.5,223,10.0,161.17,Regular
+P015,Face Wash,Personal Care,2026-08-01,90,160.48,52,67.0,176,0.0,177.92,Regular
+P015,Face Wash,Personal Care,2026-09-01,90,152.14,44,93.5,292,5.0,167.47,Regular
+P015,Face Wash,Personal Care,2026-10-01,90,158.48,53,56.3,302,,154.8,Festive
+P015,Face Wash,Personal Care,2026-11-01,90,136.39,72,51.1,273,15.0,147.45,Festive
+P015,Face Wash,Personal Care,2026-12-01,90,155.06,70,71.5,252,,176.35,Festive
+P015,Face Wash,Personal Care,2027-01-01,90,155.61,55,37.2,268,0.0,164.58,Regular
+P016,Sunscreen,Personal Care,2025-01-01,180,288.7,115,31.4,290,5.0,286.94,Regular
+P016,Sunscreen,Personal Care,2025-02-01,180,260.28,171,86.3,317,15.0,326.82,Regular
+P016,Sunscreen,Personal Care,2025-03-01,180,285.08,156,72.5,208,5.0,291.64,Summer
+P016,Sunscreen,Personal Care,2025-04-01,180,290.66,159,71.1,223,5.0,310.55,Summer
+P016,Sunscreen,Personal Care,2025-05-01,180,249.55,162,63.6,89,15.0,316.24,Summer
+P016,Sunscreen,Personal Care,2025-06-01,180,305.85,148,70.0,42,0.0,317.08,Regular
+P016,Sunscreen,Personal Care,2025-07-01,180,289.4,145,51.8,347,5.0,318.08,Regular
+P016,Sunscreen,Personal Care,2025-08-01,180,262.74,144,87.6,206,10.0,283.95,Regular
+P016,Sunscreen,Personal Care,2025-09-01,180,289.26,136,78.2,101,5.0,327.98,Regular
+P016,Sunscreen,Personal Care,2025-10-01,180,268.25,130,35.3,60,10.0,295.32,Festive
+P016,Sunscreen,Personal Care,2025-11-01,180,257.9,165,54.1,175,15.0,291.56,Festive
+P016,Sunscreen,Personal Care,2025-12-01,180,265.63,192,88.5,180,10.0,317.72,Festive
+P016,Sunscreen,Personal Care,2026-01-01,180,252.34,192,83.2,188,15.0,326.71,Regular
+P016,Sunscreen,Personal Care,2026-02-01,180,247.02,184,75.6,28,15.0,294.97,Regular
+P016,Sunscreen,Personal Care,2026-03-01,180,257.35,155,62.5,147,15.0,299.91,Summer
+P016,Sunscreen,Personal Care,2026-04-01,180,276.72,150,34.6,129,10.0,285.36,Summer
+P016,Sunscreen,Personal Care,2026-05-01,180,232.2,175,62.1,186,20.0,305.71,Summer
+P016,Sunscreen,Personal Care,2026-06-01,180,278.39,125,58.2,190,5.0,317.83,Regular
+P016,Sunscreen,Personal Care,2026-07-01,180,295.39,139,88.0,314,0.0,305.61,Regular
+P016,Sunscreen,Personal Care,2026-08-01,180,299.53,112,73.1,196,0.0,315.59,Regular
+P016,Sunscreen,Personal Care,2026-09-01,180,266.85,103,41.2,77,10.0,320.59,Regular
+P016,Sunscreen,Personal Care,2026-10-01,180,294.07,109,44.5,153,0.0,316.73,Festive
+P016,Sunscreen,Personal Care,2026-11-01,180,257.18,166,67.3,283,15.0,313.45,Festive
+P016,Sunscreen,Personal Care,2026-12-01,180,295.69,170,84.0,38,0.0,273.87,Festive
+P016,Sunscreen,Personal Care,2027-01-01,180,234.35,158,64.2,297,20.0,321.69,Regular
+P017,Cookware Set,Home,2025-01-01,1400,2148.46,47,67.8,105,0.0,2029.09,Regular
+P017,Cookware Set,Home,2025-02-01,1400,2001.29,47,50.5,254,10.0,2239.94,Regular
+P017,Cookware Set,Home,2025-03-01,1400,2037.1,54,57.6,44,10.0,2388.67,Summer
+P017,Cookware Set,Home,2025-04-01,1400,2011.21,43,87.3,220,10.0,2462.02,Summer
+P017,Cookware Set,Home,2025-05-01,1400,2176.41,45,81.7,59,0.0,2332.76,Summer
+P017,Cookware Set,Home,2025-06-01,1400,1890.85,49,58.7,272,15.0,1998.43,Regular
+P017,Cookware Set,Home,2025-07-01,1400,2142.11,46,77.0,216,5.0,2118.34,Regular
+P017,Cookware Set,Home,2025-08-01,1400,1895.66,46,78.2,270,15.0,2086.48,Regular
+P017,Cookware Set,Home,2025-09-01,1400,1996.89,48,100.0,245,10.0,2109.95,Regular
+P017,Cookware Set,Home,2025-10-01,1400,2160.66,48,82.1,111,0.0,2263.48,Festive
+P017,Cookware Set,Home,2025-11-01,1400,1849.06,53,52.4,162,15.0,2345.82,Festive
+P017,Cookware Set,Home,2025-12-01,1400,1974.1,49,60.9,156,10.0,2179.59,Festive
+P017,Cookware Set,Home,2026-01-01,1400,2187.18,45,51.3,156,0.0,2248.53,Regular
+P017,Cookware Set,Home,2026-02-01,1400,2148.66,48,59.2,197,0.0,2083.98,Regular
+P017,Cookware Set,Home,2026-03-01,1400,2145.38,56,77.0,20,0.0,2245.02,Summer
+P017,Cookware Set,Home,2026-04-01,1400,2257.23,53,65.1,199,0.0,2031.5,Summer
+P017,Cookware Set,Home,2026-05-01,1400,2261.61,43,49.1,345,0.0,2077.8,Summer
+P017,Cookware Set,Home,2026-06-01,1400,1829.81,51,66.2,307,15.0,2461.46,Regular
+P017,Cookware Set,Home,2026-07-01,1400,2110.8,38,,69,5.0,2199.82,Regular
+P017,Cookware Set,Home,2026-08-01,1400,2226.56,33,64.0,219,0.0,2462.58,Regular
+P017,Cookware Set,Home,2026-09-01,1400,2000.95,54,100.0,39,10.0,2263.63,Regular
+P017,Cookware Set,Home,2026-10-01,1400,2207.33,48,74.2,254,0.0,2405.75,Festive
+P017,Cookware Set,Home,2026-11-01,1400,2134.51,51,43.8,48,0.0,2456.41,Festive
+P017,Cookware Set,Home,2026-12-01,1400,2188.22,46,77.0,82,0.0,2136.04,Festive
+P017,Cookware Set,Home,2027-01-01,1400,1871.16,66,71.7,68,15.0,2141.83,Regular
+P018,Power Bank,Electronics,2025-01-01,850,1152.07,157,77.9,53,10.0,1324.26,Regular
+P018,Power Bank,Electronics,2025-02-01,850,1296.59,177,65.7,152,0.0,1355.09,Regular
+P018,Power Bank,Electronics,2025-03-01,850,1183.83,167,65.0,290,10.0,1373.76,Summer
+P018,Power Bank,Electronics,2025-04-01,850,1307.28,117,48.7,327,0.0,1188.06,Summer
+P018,Power Bank,Electronics,2025-05-01,850,1189.5,166,79.4,72,10.0,1403.98,Summer
+P018,Power Bank,Electronics,2025-06-01,850,1245.54,133,78.9,231,5.0,1229.14,Regular
+P018,Power Bank,Electronics,2025-07-01,850,1318.15,128,58.6,216,0.0,1193.24,Regular
+P018,Power Bank,Electronics,2025-08-01,850,1318.55,131,62.9,194,0.0,1252.82,Regular
+P018,Power Bank,Electronics,2025-09-01,850,1200.54,125,77.1,111,10.0,1195.27,Regular
+P018,Power Bank,Electronics,2025-10-01,850,1167.29,139,73.5,300,10.0,1332.2,Festive
+P018,Power Bank,Electronics,2025-11-01,850,1160.54,137,53.2,303,10.0,1394.84,Festive
+P018,Power Bank,Electronics,2025-12-01,850,1052.05,157,64.5,316,20.0,1345.65,Festive
+P018,Power Bank,Electronics,2026-01-01,850,1121.69,153,52.5,145,15.0,1296.95,Regular
+P018,Power Bank,Electronics,2026-02-01,850,1329.13,160,61.9,305,0.0,1196.98,Regular
+P018,Power Bank,Electronics,2026-03-01,850,1144.67,171,68.6,183,10.0,1230.71,Summer
+P018,Power Bank,Electronics,2026-04-01,850,1328.84,143,57.2,67,0.0,1275.96,Summer
+P018,Power Bank,Electronics,2026-05-01,850,1198.23,170,76.0,261,5.0,1444.6,Summer
+P018,Power Bank,Electronics,2026-06-01,850,1093.38,154,82.0,94,15.0,1343.7,Regular
+P018,Power Bank,Electronics,2026-07-01,850,1188.81,135,80.8,57,10.0,1386.57,Regular
+P018,Power Bank,Electronics,2026-08-01,850,1265.08,120,56.5,107,5.0,1419.11,Regular
+P018,Power Bank,Electronics,2026-09-01,850,1216.11,143,76.8,47,5.0,1217.67,Regular
+P018,Power Bank,Electronics,2026-10-01,850,1157.28,187,82.5,244,10.0,1353.84,Festive
+P018,Power Bank,Electronics,2026-11-01,850,1180.07,138,63.1,104,10.0,1298.07,Festive
+P018,Power Bank,Electronics,2026-12-01,850,1281.29,157,73.4,40,0.0,1215.45,Festive
+P018,Power Bank,Electronics,2027-01-01,850,1302.25,167,57.8,82,0.0,1205.93,Regular
+P019,Keyboard,Electronics,2025-01-01,600,1012.27,116,100.0,52,0.0,1066.36,Regular
+P019,Keyboard,Electronics,2025-02-01,600,1028.73,117,,42,0.0,913.09,Regular
+P019,Keyboard,Electronics,2025-03-01,600,833.04,97,37.4,254,15.0,899.28,Summer
+P019,Keyboard,Electronics,2025-04-01,600,988.92,120,56.6,276,0.0,914.54,Summer
+P019,Keyboard,Electronics,2025-05-01,600,782.06,132,84.8,344,20.0,1056.23,Summer
+P019,Keyboard,Electronics,2025-06-01,600,973.62,114,86.3,204,0.0,1031.88,Regular
+P019,Keyboard,Electronics,2025-07-01,600,874.29,125,81.8,344,10.0,1089.65,Regular
+P019,Keyboard,Electronics,2025-08-01,600,930.47,105,84.4,67,5.0,911.78,Regular
+P019,Keyboard,Electronics,2025-09-01,600,980.72,86,51.8,67,0.0,905.0,Regular
+P019,Keyboard,Electronics,2025-10-01,600,952.18,122,68.9,122,5.0,919.78,Festive
+P019,Keyboard,Electronics,2025-11-01,600,856.76,89,54.3,324,15.0,1103.11,Festive
+P019,Keyboard,Electronics,2025-12-01,600,960.51,114,96.6,103,5.0,1072.87,Festive
+P019,Keyboard,Electronics,2026-01-01,600,985.85,117,71.0,137,0.0,971.76,Regular
+P019,Keyboard,Electronics,2026-02-01,600,879.63,95,50.5,134,10.0,1076.65,Regular
+P019,Keyboard,Electronics,2026-03-01,600,926.96,88,41.7,179,5.0,1013.01,Summer
+P019,Keyboard,Electronics,2026-04-01,600,788.88,128,54.7,255,20.0,977.17,Summer
+P019,Keyboard,Electronics,2026-05-01,600,975.91,109,76.0,323,0.0,1021.35,Summer
+P019,Keyboard,Electronics,2026-06-01,600,886.74,116,71.1,287,10.0,1006.57,Regular
+P019,Keyboard,Electronics,2026-07-01,600,874.45,72,49.3,121,10.0,916.53,Regular
+P019,Keyboard,Electronics,2026-08-01,600,982.7,110,66.4,329,0.0,940.59,Regular
+P019,Keyboard,Electronics,2026-09-01,600,906.74,96,58.3,336,10.0,1055.13,Regular
+P019,Keyboard,Electronics,2026-10-01,600,939.02,83,59.5,296,5.0,922.23,Festive
+P019,Keyboard,Electronics,2026-11-01,600,894.84,112,81.3,230,10.0,918.92,Festive
+P019,Keyboard,Electronics,2026-12-01,600,898.65,136,87.8,304,10.0,1006.13,Festive
+P019,Keyboard,Electronics,2027-01-01,600,1025.52,78,64.0,178,0.0,969.25,Regular
+P020,Travel Mug,Home,2025-01-01,240,409.38,100,73.7,217,0.0,441.34,Regular
+P020,Travel Mug,Home,2025-02-01,240,404.68,85,51.4,340,0.0,368.03,Regular
+P020,Travel Mug,Home,2025-03-01,240,365.59,108,79.0,163,10.0,412.15,Summer
+P020,Travel Mug,Home,2025-04-01,240,372.75,95,59.1,130,5.0,,Summer
+P020,Travel Mug,Home,2025-05-01,240,334.92,126,90.8,193,15.0,404.81,Summer
+P020,Travel Mug,Home,2025-06-01,240,399.07,85,51.9,128,0.0,418.08,Regular
+P020,Travel Mug,Home,2025-07-01,240,389.81,91,80.4,149,0.0,362.5,Regular
+P020,Travel Mug,Home,2025-08-01,240,358.68,75,56.1,110,10.0,418.61,Regular
+P020,Travel Mug,Home,2025-09-01,240,355.11,80,48.5,213,10.0,388.1,Regular
+P020,Travel Mug,Home,2025-10-01,240,387.98,85,74.9,259,5.0,362.29,Festive
+P020,Travel Mug,Home,2025-11-01,240,408.94,94,80.0,160,0.0,399.03,Festive
+P020,Travel Mug,Home,2025-12-01,240,340.31,100,48.9,192,15.0,376.89,Festive
+P020,Travel Mug,Home,2026-01-01,240,390.34,120,78.8,164,0.0,420.43,Regular
+P020,Travel Mug,Home,2026-02-01,240,403.6,115,77.5,184,0.0,415.98,Regular
+P020,Travel Mug,Home,2026-03-01,240,345.51,107,65.3,319,15.0,404.39,Summer
+P020,Travel Mug,Home,2026-04-01,240,351.21,96,61.1,163,10.0,403.97,Summer
+P020,Travel Mug,Home,2026-05-01,240,349.56,102,77.5,224,10.0,433.74,Summer
+P020,Travel Mug,Home,2026-06-01,240,371.19,95,50.3,79,5.0,405.51,Regular
+P020,Travel Mug,Home,2026-07-01,240,314.37,84,56.6,204,20.0,365.77,Regular
+P020,Travel Mug,Home,2026-08-01,240,401.3,52,50.1,53,0.0,,Regular
+P020,Travel Mug,Home,2026-09-01,240,403.29,85,60.9,310,0.0,425.51,Regular
+P020,Travel Mug,Home,2026-10-01,240,348.35,116,75.0,46,10.0,362.18,Festive
+P020,Travel Mug,Home,2026-11-01,240,385.64,107,71.8,281,5.0,359.69,Festive
+P020,Travel Mug,Home,2026-12-01,240,354.82,89,37.4,281,10.0,386.34,Festive
+P020,Travel Mug,Home,2027-01-01,240,380.25,84,35.3,202,5.0,397.05,Regular
+P013,Yoga Mat,Fitness,2025-09-01,300,565.28,37,37.6,326,0.0,587.11,Regular
+P001,Wireless Mouse,Electronics,2026-02-01,450,699.04,124,72.1,98,0.0,652.52,Regular
+P017,Cookware Set,Home,2026-03-01,1400,2145.38,56,77.0,20,0.0,2245.02,Summer
+P002,Bluetooth Headphones,Electronics,2025-08-01,1100,1742.59,50,59.8,123,0.0,1677.71,Regular
+P019,Keyboard,Electronics,2025-11-01,600,856.76,89,54.3,324,15.0,1103.11,Festive
+P007,Denim Jeans,Fashion,2025-06-01,650,957.91,149,72.0,96,15.0,1193.0,Regular
+P010,Water Bottle,Home,2027-01-01,180,265.19,83,56.5,36,10.0,326.11,Regular
+P009,Backpack,Accessories,2026-06-01,700,1231.81,43,92.3,82,0.0,1119.83,Regular

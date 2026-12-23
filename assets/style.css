@@ -1,0 +1,286 @@
+
+/* GLOBAL */
+.stApp {
+    background: #080811;
+    color: #f4f1ff;
+    font-family: "Segoe UI", sans-serif;
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1500px;
+}
+
+/* SIDEBAR */
+[data-testid="stSidebar"] {
+    background: #10101c;
+    border-right: 1px solid #27243b;
+}
+
+[data-testid="stSidebar"] [data-testid="stButton"] button {
+    background: transparent;
+    border: 1px solid transparent;
+    color: #b9b5cb;
+    text-align: left;
+    border-radius: 9px;
+    padding: 12px;
+    transition: 0.2s;
+}
+
+[data-testid="stSidebar"] [data-testid="stButton"] button:hover {
+    background: #29203f;
+    color: white;
+    border-color: #7950df;
+}
+
+[data-testid="stSidebar"] [data-testid="stButton"] button[kind="primary"] {
+    background: linear-gradient(110deg, #6537d5, #9564ef);
+    color: white;
+    border-color: #9564ef;
+}
+
+/* BRAND */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0 22px;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #7139e9, #bd70ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    color: white;
+}
+
+.brand-name {
+    font-size: 23px;
+    font-weight: 800;
+    color: white;
+}
+
+.brand-subtitle {
+    color: #8f87aa;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.sidebar-status {
+    background: #191927;
+    border: 1px solid #302c44;
+    border-radius: 12px;
+    padding: 14px;
+    color: #e9e3ff;
+    font-size: 13px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #44d69c;
+    margin-right: 7px;
+    box-shadow: 0 0 10px #44d69c;
+}
+
+.sidebar-small {
+    color: #858096;
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+.sidebar-footer {
+    margin-top: 30px;
+    background: linear-gradient(145deg, #292044, #171522);
+    border: 1px solid #40305f;
+    padding: 16px;
+    border-radius: 13px;
+    font-size: 13px;
+    color: white;
+}
+
+.footer-symbol {
+    color: #b38aff;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.sidebar-footer p,
+.sidebar-footer small {
+    color: #a9a2bd;
+}
+
+/* HEADINGS */
+.welcome {
+    color: #ae8bff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.main-heading {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 800;
+    margin-top: 5px;
+}
+
+.sub-heading {
+    color: #9792a9;
+    font-size: 14px;
+}
+
+.top-status {
+    margin-top: 12px;
+    padding: 12px;
+    text-align: center;
+    background: #151522;
+    border: 1px solid #302b43;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+/* KPI CARDS */
+.metric-card {
+    background: linear-gradient(145deg, #191927, #11111c);
+    border: 1px solid #302c43;
+    border-radius: 15px;
+    padding: 19px;
+    min-height: 145px;
+    transition: 0.25s;
+}
+
+.metric-card:hover {
+    border-color: #9364ee;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px #6f40c522;
+}
+
+.metric-top {
+    display: flex;
+    justify-content: space-between;
+    color: #aaa5bc;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+}
+
+.metric-icon {
+    color: #bd94ff;
+    font-size: 22px;
+}
+
+.metric-value {
+    color: white;
+    font-size: 27px;
+    font-weight: 800;
+    margin-top: 17px;
+}
+
+.metric-description {
+    color: #77748a;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+/* CONTENT PANELS */
+.panel-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    margin: 20px 0 12px;
+}
+
+/* DATAFRAME */
+[data-testid="stDataFrame"] {
+    border: 1px solid #302c43;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* INPUTS */
+.stTextInput input,
+.stSelectbox div[data-baseweb="select"] {
+    background: #151522;
+    border-color: #37304f;
+    color: white;
+    border-radius: 9px;
+}
+
+.stTextInput input:focus {
+    border-color: #9364ee;
+    box-shadow: 0 0 0 1px #9364ee;
+}
+
+/* BUTTONS */
+.stButton button,
+.stDownloadButton button {
+    background: linear-gradient(110deg, #7040dc, #9865ee);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.stButton button:hover,
+.stDownloadButton button:hover {
+    background: linear-gradient(110deg, #8859ef, #b07aff);
+    color: white;
+    border: none;
+    box-shadow: 0 5px 20px #8145dd44;
+}
+
+/* UPLOAD */
+[data-testid="stFileUploader"] {
+    background: #141421;
+    border: 1px dashed #7652bd;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+/* EMPTY STATE */
+.empty-state {
+    background: #141421;
+    border: 1px dashed #60428d;
+    padding: 70px 20px;
+    text-align: center;
+    border-radius: 18px;
+    margin-top: 30px;
+}
+
+.empty-icon {
+    font-size: 55px;
+    color: #a77aff;
+}
+
+.empty-state h2 {
+    color: white;
+}
+
+.empty-state p {
+    color: #aaa5bc;
+}
+
+/* FOOTER */
+.bottom-footer {
+    margin-top: 45px;
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #27243a;
+    color: #777187;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
